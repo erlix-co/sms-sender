@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Community SMS</string>
+    <string name="main_title">מערכת הודעות SMS ארגונית</string>
+    <string name="dialog_title">עזרה</string>
+    <string name="dialog_ok">הבנתי</string>
+    <string name="dialog_text">1. האפליקציה תומכת בקבצי CSV ו-XLSX. חלון בחירת הקבצים מסונן לסוגים נתמכים אלו.\n\n2. בכל הודעה, טוקנים בסוגריים מרובעים (למשל [שם], [סכום]) מתמזגים לפי כותרת עמודה תואמת.\n\n3. לצורך שליחה, חייבת להיות עמודת טלפון (למשל: טלפון).\n\n4. לפני שליחה מוצגת תצוגה מקדימה עם: הודעה ראשונה, כמות מוכנה לשליחה, כמויות דילוג, ואזהרה על עלויות אפשריות מול מפעיל הסלולר.\n\n5. ניתן להגדיר מקסימום הודעות לכל אישור. האפליקציה נעצרת ומבקשת אישור לפני כל מנה נוספת.\n\n6. אם השדה נשאר ריק, מצב ללא הגבלה יכול לשלוח את כל ההודעות המוכנות לאחר אזהרה ברורה.\n\n7. במצב תזמון, כל ההודעות המוכנות יישלחו אוטומטית בזמן שנבחר, ללא אישור נוסף וללא מגבלת מנות.\n\n8. ניתן לצפות בלוג השליחה ולאפס מונים/תבניות מקומיים לפי הצורך.</string>
+
+    <string name="button_select_file">בחר קובץ</string>
+    <string name="button_send">שלח הודעות</string>
+    <string name="button_help">עזרה</string>
+
+    <string name="toast_file_not_loaded">לא נבחר קובץ עדיין</string>
+    <string name="toast_sent_summary">נשלחו %1$d מתוך %2$d שורות</string>
+    <string name="toast_sent_summary_detailed">נשלחו: %1$d | נכשלו: %2$d | מוכנות: %3$d | דולגו: %4$d</string>
+    <string name="toast_file_selected">נבחר קובץ: %1$s (%2$d שורות)</string>
+    <string name="toast_error_general">שגיאה כללית: %1$s</string>
+    <string name="toast_sms_error">שגיאה בשליחה ל־%1$s</string>
+    <string name="toast_invalid_file_type">הקובץ חייב להיות מסוג CSV או XLSX</string>
+    <string name="toast_sms_permission_required">נדרשת הרשאת SMS כדי לשלוח הודעות</string>
+    <string name="toast_template_required">יש להזין קודם תבנית הודעה</string>
+    <string name="toast_no_messages_ready">לא נמצאו הודעות מוכנות לשליחה</string>
+    <string name="toast_schedule_must_be_future">יש לבחור תאריך ושעה עתידיים</string>
+    <string name="toast_scheduled">ההודעות תוזמנו בהצלחה</string>
+    <string name="toast_schedule_canceled">התזמון בוטל</string>
+    <string name="toast_log_reset">הלוג והמונה אופסו</string>
+    <string name="toast_templates_cleared">התבניות נמחקו</string>
+
+    <string name="message_template_hint">הזן הודעה עם טוקנים כמו [שם] [מספר חדר] וכו׳</string>
+    <string name="threshold_hint">סינון לפי סכום (אופציונלי)</string>
+    <string name="threshold_label">סינון לפי סכום</string>
+    <string name="threshold_help_title">סינון לפי סכום</string>
+    <string name="threshold_help_body">כאשר בקובץ יש סכומים שונים, ניתן להגדיר סכום מינימום. הודעות עבור שורות עם סכום נמוך מהסף לא יישלחו.</string>
+    <string name="max_messages_per_approval_hint">מקסימום הודעות לכל אישור (ריק = ללא הגבלה)</string>
+    <string name="max_messages_per_approval_label">מקסימום הודעות לכל אישור (ריק = ללא הגבלה)</string>
+    <string name="max_messages_label">מקסימום הודעות</string>
+    <string name="max_messages_help_title">מקסימום הודעות</string>
+    <string name="max_messages_help_body">הגבלת כמות ההודעות הנשלחות.\n\nלאחר שליחת הכמות שנבחרה, יש לאשר המשך שליחה.\n\nאפשרות זו פעילה רק בשליחה מיידית, ולא בשליחה מתוזמנת.\n\nחלון האפליקציה חייב להיות פתוח עד לסיום השליחה.</string>
+    <string name="picker_title">בחר קובץ CSV או XLSX</string>
+    <string name="schedule_not_set">לא נבחר תזמון</string>
+    <string name="schedule_button">תזמן שליחה</string>
+    <string name="schedule_exists_title">כבר קיים תזמון</string>
+    <string name="schedule_option_edit">ערוך זמן תזמון</string>
+    <string name="schedule_option_cancel">בטל תזמון</string>
+    <string name="log_button">לוג שליחה</string>
+    <string name="log_title">סיכום שליחה</string>
+    <string name="log_empty">אין רשומות לוג עדיין</string>
+    <string name="log_sent_total">סה״כ נשלחו: %1$d</string>
+    <string name="log_failed_total">סה״כ נכשלו: %1$d</string>
+    <string name="reset_button">אפס</string>
+    <string name="templates_button">תבניות</string>
+    <string name="templates_empty">אין עדיין תבניות שמורות</string>
+    <string name="clear_button">נקה</string>
+    <string name="powered_by">מופעל על ידי erlix.net</string>
+
+    <string name="preview_title">אישור הודעה ראשונה</string>
+    <string name="preview_body">ההודעה הראשונה שתישלח:\n\n%1$s</string>
+    <string name="preview_body_detailed">ההודעה הראשונה שתישלח:\n\n%1$s\n\nמוכנות לשליחה: %2$d\nדולגו (תאים ריקים): %3$d\nדולגו (ללא טלפון): %4$d\nדולגו (סף סכום): %5$d\n\nשליחת SMS עלולה לגרור חיוב מצד מפעיל הסלולר.\n\n%6$s</string>
+    <string name="preview_confirm">שלח</string>
+    <string name="preview_cancel">ביטול</string>
+    <string name="continue_send_title">המשך שליחה</string>
+    <string name="continue_send_message">נשלחו: %1$d\nנכשלו: %2$d\nסה\"כ מוכנות: %3$d\n\nהמנה הבאה: %4$d\nיישארו לאחר המנה: %5$d\n\nלהמשיך בשליחה?</string>
+    <string name="continue_send_confirm">המשך</string>
+    <string name="unlimited_send_warning_title">אזהרת שליחה ללא הגבלה</string>
+    <string name="unlimited_send_warning_message">נבחרה שליחה ללא הגבלה. ההודעות ימשיכו להישלח ללא אישורים נוספים ועלולות לגרום לעלויות משמעותיות מול מפעיל הסלולר. להמשיך?</string>
+    <string name="schedule_warning_title">אזהרת שליחה מתוזמנת</string>
+    <string name="schedule_warning_body">במצב תזמון כל ההודעות המוכנות יישלחו אוטומטית בזמן שנבחר, ללא חלון אישור נוסף וללא מגבלת מנות. להמשיך בתזמון?</string>
+    <string name="schedule_warning_confirm">תזמן עכשיו</string>
+    <string name="schedule_no_additional_confirmation_notice">מצב תזמון: ההודעות יישלחו אוטומטית בזמן שנבחר ללא אישור נוסף.</string>
+
+    <string name="consent_title">אישור שימוש בשליחת SMS</string>
+    <string name="consent_message">האפליקציה שולחת הודעות SMS רק לפי בחירתך ולפי הנתונים שאתה טוען. ייתכן חיוב כספי מצד ספק הסלולר. באישור זה אתה מאשר שימוש בפונקציית השליחה.</string>
+    <string name="consent_accept">מאשר</string>
+    <string name="consent_cancel">ביטול</string>
+</resources>

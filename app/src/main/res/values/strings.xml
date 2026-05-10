@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Community SMS</string>
+    <string name="main_title">Organizational SMS Communication</string>
+    <string name="dialog_title">Help</string>
+    <string name="dialog_ok">Got it</string>
+    <string name="dialog_text">1. The app supports CSV and XLSX files. The file chooser is filtered to these supported formats.\n\n2. In every message, tokens in square brackets (for example [name], [amount]) are merged from matching column headers.\n\n3. Sending requires a phone column (for example: phone).\n\n4. Before sending, the app shows a preview with: first message, ready count, skipped counts, and a carrier-cost notice.\n\n5. You can set a maximum messages-per-approval limit. The app pauses and asks before each next batch.\n\n6. If the limit is left empty, unlimited mode can send all ready messages after a clear warning.\n\n7. In scheduled mode, all ready messages are sent automatically at the selected time, without additional confirmation and without per-batch limits.\n\n8. You can view delivery logs and reset local counters/templates as needed.</string>
+
+    <string name="button_select_file">Choose File</string>
+    <string name="button_send">Send Messages</string>
+    <string name="button_help">Help</string>
+
+    <string name="toast_file_not_loaded">No file selected yet</string>
+    <string name="toast_sent_summary">Sent %1$d out of %2$d rows</string>
+    <string name="toast_sent_summary_detailed">Sent: %1$d | Failed: %2$d | Ready: %3$d | Skipped: %4$d</string>
+    <string name="toast_file_selected">File selected: %1$s (%2$d rows)</string>
+    <string name="toast_error_general">Error: %1$s</string>
+    <string name="toast_sms_error">SMS failed to %1$s</string>
+    <string name="toast_invalid_file_type">File must be CSV or XLSX</string>
+    <string name="toast_sms_permission_required">SMS permission is required to send messages</string>
+    <string name="toast_template_required">Please enter a message template first</string>
+    <string name="toast_no_messages_ready">No messages are ready to send</string>
+    <string name="toast_schedule_must_be_future">Please choose a future date and time</string>
+    <string name="toast_scheduled">Messages were scheduled successfully</string>
+    <string name="toast_schedule_canceled">Scheduled send was canceled</string>
+    <string name="toast_log_reset">Log and counters were reset</string>
+    <string name="toast_templates_cleared">Templates were cleared</string>
+
+    <string name="message_template_hint">Enter message with tokens like [name] [room number] etc.</string>
+    <string name="threshold_hint">Amount threshold filter (optional)</string>
+    <string name="threshold_label">Filter by amount</string>
+    <string name="threshold_help_title">Amount filter</string>
+    <string name="threshold_help_body">If your file contains different amounts, you can set a minimum amount. Messages for rows below this amount will be skipped.</string>
+    <string name="max_messages_per_approval_hint">Max messages per approval (leave empty for unlimited)</string>
+    <string name="max_messages_per_approval_label">Max messages per approval (empty = unlimited)</string>
+    <string name="max_messages_label">Maximum messages</string>
+    <string name="max_messages_help_title">Maximum messages</string>
+    <string name="max_messages_help_body">Limits the number of messages sent.\n\nAfter sending the selected amount, you must confirm to continue sending.\n\nThis option is active only for immediate sending, not for scheduled sending.\n\nThe app window must remain open until sending is complete.</string>
+    <string name="picker_title">Choose CSV or XLSX file</string>
+    <string name="schedule_not_set">No schedule selected</string>
+    <string name="schedule_button">Schedule Send</string>
+    <string name="schedule_exists_title">A schedule already exists</string>
+    <string name="schedule_option_edit">Edit scheduled time</string>
+    <string name="schedule_option_cancel">Cancel scheduled send</string>
+    <string name="log_button">Delivery Log</string>
+    <string name="log_title">Delivery summary</string>
+    <string name="log_empty">No log entries yet</string>
+    <string name="log_sent_total">Total sent: %1$d</string>
+    <string name="log_failed_total">Total failed: %1$d</string>
+    <string name="reset_button">Reset</string>
+    <string name="templates_button">Templates</string>
+    <string name="templates_empty">No templates saved yet</string>
+    <string name="clear_button">Clear</string>
+    <string name="powered_by">Powered by erlix.net</string>
+
+    <string name="preview_title">Confirm first message</string>
+    <string name="preview_body">First message to send:\n\n%1$s</string>
+    <string name="preview_body_detailed">First message to send:\n\n%1$s\n\nReady to send: %2$d\nSkipped (empty cells): %3$d\nSkipped (missing phone): %4$d\nSkipped (threshold): %5$d\n\nSMS delivery may involve charges from your mobile carrier.\n\n%6$s</string>
+    <string name="preview_confirm">Send</string>
+    <string name="preview_cancel">Cancel</string>
+    <string name="continue_send_title">Continue sending</string>
+    <string name="continue_send_message">Sent: %1$d\nFailed: %2$d\nTotal ready: %3$d\n\nNext batch: %4$d\nRemaining after this batch: %5$d\n\nDo you want to continue?</string>
+    <string name="continue_send_confirm">Continue</string>
+    <string name="unlimited_send_warning_title">Unlimited sending warning</string>
+    <string name="unlimited_send_warning_message">You selected unlimited sending. Messages will continue without additional approvals and may create significant carrier charges. Continue?</string>
+    <string name="schedule_warning_title">Scheduled sending warning</string>
+    <string name="schedule_warning_body">Scheduled mode sends all ready messages automatically at the selected time, without an additional confirmation step and without per-batch limits. Continue scheduling?</string>
+    <string name="schedule_warning_confirm">Schedule now</string>
+    <string name="schedule_no_additional_confirmation_notice">Scheduled mode: messages will be sent automatically at the selected time without additional confirmation.</string>
+
+    <string name="consent_title">SMS sending consent</string>
+    <string name="consent_message">This app sends SMS only by your explicit action and based on data you load. Your mobile carrier may charge for SMS. By continuing, you approve using the sending feature.</string>
+    <string name="consent_accept">I Agree</string>
+    <string name="consent_cancel">Cancel</string>
+</resources>
