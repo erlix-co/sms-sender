@@ -32,6 +32,22 @@
 - **Decision:** Separate `dev` and `prod` flavors with distinct package identity for dev.
 - **Why:** Allows side-by-side install and safer iterative testing on real devices.
 
+## 9) Play-aligned UX: immediate vs scheduled semantics
+- **Decision:** Immediate send may use **max messages per approval** with explicit continue prompts, or **unlimited** after a dedicated warning. Scheduled send sends **all** ready messages at the alarm time with no per-batch prompts; user must confirm a **schedule warning** that states no second in-app confirmation at fire time and no batch cap.
+- **Why:** Reduces “silent bulk automation” perception for interactive sends while keeping a clear, disclosed path for deferred sends.
+
+## 10) File picker MIME narrowing
+- **Decision:** Pass `Intent.EXTRA_MIME_TYPES` for CSV/XLSX-related types alongside `ACTION_OPEN_DOCUMENT`.
+- **Why:** Improves discoverability and reduces accidental selection of unsupported files (provider-dependent).
+
+## 11) Locale-clean UI strings
+- **Decision:** All user-visible copy lives in `values/strings.xml` and `values-iw/strings.xml`; layouts reference `@string/...` only.
+- **Why:** Consistent single-language UI per locale and easier Play listing alignment.
+
+## 12) Public source vs marketing site
+- **Decision:** Application source lives in GitHub (`erlix-co/sms-sender`); public product pages on erlix.net remain showcase-only (same separation pattern as other Erlix projects).
+- **Why:** Clear split between marketing HTML and buildable source, simpler deploy story.
+
 ## Key Dependencies
 - `androidx.appcompat`
 - `com.google.android.material`

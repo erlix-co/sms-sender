@@ -19,8 +19,12 @@ The app may process:
 Data is used only to provide core in-app functionality:
 - Parse selected files
 - Build SMS messages from user templates
-- Send SMS messages only after explicit user approval
+- Send SMS messages after explicit user actions and confirmations as described in the app
 - Show local delivery summaries and logs
+
+**Immediate sending:** After a detailed preview, the app may send in batches. If you set a maximum number of messages per batch, the app pauses and asks you to confirm before sending the next batch. If you leave that field empty, you may choose unlimited sending only after an explicit in-app warning. For batched flows, the app should remain open until you finish or cancel, so continuation prompts can be shown.
+
+**Scheduled sending:** If you confirm scheduling, all messages that are ready to send at the scheduled time may be sent automatically without an additional confirmation step at that moment, and without per-batch limits. This is disclosed in the app before you confirm the schedule.
 
 ## Local Processing and Storage
 
@@ -32,20 +36,20 @@ Data is used only to provide core in-app functionality:
 ## Permissions
 
 The app requests only `SEND_SMS`, which is required for core functionality:
-- Sending SMS messages explicitly initiated by the user
-- Sending previously user-approved scheduled messages at the selected time
+- Sending SMS messages explicitly initiated by the user (including continued batches after in-app confirmation)
+- Sending scheduled messages at the user-selected time after the user confirmed scheduling and the associated warnings
 
 ## User Control
 
 Users can:
 - Choose which file to import
-- Review a preview before sending
+- Review a detailed preview before sending
 - Cancel sends and cancel scheduling
 - Clear saved templates and local logs
 
 ## Background Behavior
 
-If the user chooses scheduling, messages are sent automatically at the selected time without an additional confirmation step. This behavior is clearly disclosed in the app before scheduling is confirmed.
+If the user chooses scheduling, all ready messages may be sent automatically at the selected time without an additional confirmation step at send time, and without per-batch limits. This behavior is clearly disclosed in the app before scheduling is confirmed.
 
 ## Security
 

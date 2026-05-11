@@ -11,13 +11,15 @@ Users import their own contact lists from CSV/XLSX files, prepare message templa
 
 ## User flow summary
 
-1. User selects a contact file.
+1. User selects a contact file (picker prefers supported MIME types).
 2. User enters a message template.
-3. App shows a pre-send preview including message and send statistics.
-4. User explicitly confirms sending.
+3. App shows a pre-send preview including the first message, ready count, skipped counts (empty cells, missing phone, threshold), and a carrier-cost notice.
+4. User explicitly confirms sending (or confirms scheduling after additional warnings).
 5. App sends SMS messages using Android `SmsManager`.
 
-If scheduling is used, the app explicitly warns the user that scheduled messages will be sent automatically at the selected time without an additional confirmation prompt.
+**Immediate send:** Optional **maximum messages per batch** — the app pauses and asks before each next batch. Empty field means **unlimited** only after an explicit warning dialog. The user should keep the app open until batching completes or they cancel.
+
+**Scheduled send:** The app explicitly warns that **all** ready messages will be sent automatically at the selected time **without** a second confirmation at fire time and **without** per-batch limits.
 
 ## Compliance points
 
